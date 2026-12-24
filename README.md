@@ -1,66 +1,36 @@
-<h1 align="left">Hey 👋 What's up? I'm Matheus Andreoli Vieira</h1>
+# Hi, I'm Matheus Andreoli 👋
 
-###
+Senior System Analyst at **CI&T**, where I started as an intern in 2022.
+Full-stack developer working with Java, Quarkus, NestJS, React and Vue.
+Computer Engineering at UNISAL (2023–2026). Creating bugs since 2019.
 
-<p align="left">I'm currently working as a developer intern at CI&T.</p>
+## What I'm building
 
-###
+- **Nokori** (private): mobile-first personal finance app. TypeScript, NestJS, PostgreSQL.
+- **[homelabless](https://github.com/MatAndreoli/homelabless)**: the services I self-host, with Docker Compose, Tailscale and backups.
+- **[cache-tax](https://github.com/MatAndreoli/cache-tax)**: my fork of a Claude Code mod that keeps the prompt cache warm during breaks.
 
-<h2 align="left">About me</h2>
+## Also built
 
-###
+- **[StockMarketScrapyAzFunc](https://github.com/MatAndreoli/StockMarketScrapyAzFunc)**: serverless scraper for Brazilian stocks and REITs (FIIs), on Azure and AWS.
+- **[StockMarketWhatsAppBot](https://github.com/MatAndreoli/StockMarketWhatsAppBot)**: sends that data to WhatsApp, on demand or on a schedule.
 
-<p align="left">✨ Creating bugs since 2019<br>📚 I'm currently learning Quakus, Vue, and NodeJS<br>🎯 Goals: To become a JR developer<br>🎲 Fun fact: I study Mandarin and Japanese by myself.</p>
+## Recently updated
 
-###
+<!-- repos:start -->
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&username=MatAndreoli" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&username=MatAndreoli" height="150" alt="languages graph"  />
-</div>
+- **[files-crypto-app](https://github.com/MatAndreoli/files-crypto-app)**: App desktop em Python para criptografia de arquivos (AES-256 / RSA) e esteganografia em imagens, com sistema de logs e análise de performance.
+- **[AnkiCardTypes](https://github.com/MatAndreoli/AnkiCardTypes)**: Custom card types for anki
+- **[Golang-Tutorial](https://github.com/MatAndreoli/Golang-Tutorial)**: Learning Golang
+- **[UrlShortener](https://github.com/MatAndreoli/UrlShortener)**: Simple URL shortener
+- **[DiscordProletariatBot](https://github.com/MatAndreoli/DiscordProletariatBot)**: Discord Bot to get stock market data
 
-###
+<!-- repos:end -->
 
-<h3 align="left">I use</h3>
+## Tech
 
-###
+Java · Quarkus · TypeScript · Node.js · NestJS · React · Vue · Python · PostgreSQL · Docker
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" width="42" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" width="42" alt="nodejs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="30" width="42" alt="jest logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="30" width="42" alt="vuejs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" width="42" alt="java logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" width="42" alt="python logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" width="42" alt="docker logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="30" width="42" alt="kubernetes logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" width="42" alt="mongodb logo"  />
-</div>
+🎧 Off the keyboard, I like anime and music, and I study Japanese on my own.
 
-###
-
-<h3 align="left">I intend to study</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg" height="30" width="42" alt="ruby logo"  />
-</div>
-
-###
-
-<h4 align="left">Contacts</h4>
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/matandreoli/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="andreoli.2003@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-  <a href="+55 (11) 98973-2983" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="whatsapp logo"  />
-  </a>
-</div>
+[LinkedIn](https://www.linkedin.com/in/matandreoli/) · [Email](mailto:andreoli.2003@gmail.com)
