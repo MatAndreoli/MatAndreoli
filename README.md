@@ -18,13 +18,11 @@ Computer Engineering at UNISAL (2023–2026). Creating bugs since 2019.
 ## Recently updated
 
 <!-- repos:start -->
-
 - **[files-crypto-app](https://github.com/MatAndreoli/files-crypto-app)**: App desktop em Python para criptografia de arquivos (AES-256 / RSA) e esteganografia em imagens, com sistema de logs e análise de performance.
 - **[AnkiCardTypes](https://github.com/MatAndreoli/AnkiCardTypes)**: Custom card types for anki
 - **[Golang-Tutorial](https://github.com/MatAndreoli/Golang-Tutorial)**: Learning Golang
 - **[UrlShortener](https://github.com/MatAndreoli/UrlShortener)**: Simple URL shortener
 - **[DiscordProletariatBot](https://github.com/MatAndreoli/DiscordProletariatBot)**: Discord Bot to get stock market data
-
 <!-- repos:end -->
 
 ## Tech
